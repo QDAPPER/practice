@@ -1,1331 +1,1401 @@
 const originalQuestions = [
   {
-    q: "Project management is best defined as:",
+    q: "Which of the following best describes research according to Leedy (1997)?",
     opts: [
-      "The routine supervision of daily departmental tasks",
-      "The process of hiring and firing staff",
-      "A financial accounting technique for tracking expenses",
-      "The application of knowledge, skills, tools, and techniques to project activities to meet requirements and objectives"
+      "Mere information gathering from libraries and websites",
+      "A systematic process of collecting and analyzing information to increase understanding of a phenomenon",
+      "Transformation of facts from one location to another",
+      "A catchword used to get information"
+    ],
+    ans: 1
+  },
+  {
+    q: "According to Heros (1960), research may be broadly described as:",
+    opts: [
+      "The collection of data from primary sources only",
+      "A casual inquiry into everyday life",
+      "Any systematic endeavor or striving towards understanding complex situational problems stated in problematic form",
+      "The transformation of facts into theories without analysis"
+    ],
+    ans: 2
+  },
+  {
+    q: "A student spends three days in the library making notes from textbooks and browsing websites for information. Based on Leedy's (1997) classification, this activity is:",
+    opts: [
+      "Basic research",
+      "Applied research",
+      "Action research",
+      "NOT research"
     ],
     ans: 3
   },
   {
-    q: "The traditional \"triple constraint\" (iron triangle) of project management consists of:",
+    q: "Which of the following is NOT one of Leedy's (1997) eight distinct characteristics of the research process?",
     opts: [
-      "Risk, quality, and communication",
-      "Leadership, power, and conflict",
-      "Scope, time, and cost",
-      "Planning, executing, and closing"
+      "Research originates with a question or problem",
+      "Research guarantees immediate practical solutions",
+      "Research requires a specific plan of procedure",
+      "Research is cyclical or helical"
+    ],
+    ans: 1
+  },
+  {
+    q: "The characteristic of research that requires the researcher to eliminate personal preferences and suspend personal judgment is called:",
+    opts: [
+      "Precision",
+      "Verifiability",
+      "Objectivity",
+      "Design"
     ],
     ans: 2
   },
   {
-    q: "The entire collection of projects and programmes an organisation undertakes to achieve its strategic objectives is called a:",
+    q: "A researcher uses standardized instruments, selects an appropriate research design, and ensures data dependability. This researcher is primarily trying to achieve:",
     opts: [
-      "Project",
-      "Portfolio",
-      "Programme",
-      "Work Breakdown Structure"
-    ],
-    ans: 1
-  },
-  {
-    q: "In which organisational structure does the project manager have the LOWEST level of formal authority?",
-    opts: [
-      "Weak matrix",
-      "Functional",
-      "Balanced matrix",
-      "Projectized"
-    ],
-    ans: 1
-  },
-  {
-    q: "A \"balanced matrix\" structure is best described as one in which:",
-    opts: [
-      "Authority leans heavily towards the functional manager",
-      "Authority is shared roughly equally between functional and project managers",
-      "Authority leans heavily towards the project manager",
-      "There is no project manager at all"
-    ],
-    ans: 1
-  },
-  {
-    q: "According to the lecture note, the choice of project management technology/tools should mainly be matched to:",
-    opts: [
-      "The personal preference of the project sponsor alone",
-      "The nationality of the project team",
-      "The size and complexity of the project",
-      "The colour scheme of the organisation's logo"
-    ],
-    ans: 2
-  },
-  {
-    q: "The process group in which detailed scope, schedule, budget, and other plans are developed is:",
-    opts: [
-      "Initiating",
-      "Planning",
-      "Monitoring and Controlling",
-      "Closing"
-    ],
-    ans: 1
-  },
-  {
-    q: "Project team planning is best described as:",
-    opts: [
-      "The process of firing underperforming staff",
-      "The process of determining what roles are needed and how people will be organised before work begins",
-      "A financial technique for estimating project cost",
-      "A method for closing out vendor contracts"
-    ],
-    ans: 1
-  },
-  {
-    q: "A RACI chart classifies each person's involvement in a task using which four categories?",
-    opts: [
-      "Reward, Authority, Control, Influence",
-      "Ready, Active, Complete, Incomplete",
-      "Risk, Analysis, Cost, Impact",
-      "Responsible, Accountable, Consulted, Informed"
+      "Verifiability",
+      "Precision",
+      "Generalization",
+      "Objectivity"
     ],
     ans: 3
   },
   {
-    q: "Two common failures that a well-planned project team avoids are role ambiguity and:",
+    q: "In quantitative research, the most precise expression of truth is achieved through:",
     opts: [
-      "Excessive documentation",
-      "Too much stakeholder engagement",
-      "Excessive use of technology",
-      "Overloading (too few people assigned to too much work)"
+      "Words and descriptions",
+      "Mathematical equations or statistical findings",
+      "Personal narratives",
+      "Historical accounts"
+    ],
+    ans: 1
+  },
+  {
+    q: "Why is the statement \"any research which has no orderly design cannot be replicated for verification\" significant?",
+    opts: [
+      "It shows that design is optional in research",
+      "It proves that qualitative research is inferior",
+      "It links systematic design to the verifiability characteristic of research",
+      "It demonstrates that replication is unnecessary"
+    ],
+    ans: 2
+  },
+  {
+    q: "Verifiability in research can be achieved through which two approaches?",
+    opts: [
+      "Random sampling and hypothesis testing",
+      "Library research and internet research",
+      "Observation and interviews",
+      "Analyzing the same data with alternative tools OR replicating the study on a different sample"
     ],
     ans: 3
   },
   {
-    q: "Expectancy Theory suggests that motivation depends on:",
+    q: "A researcher argues that because his study cannot be replicated, it is still valid as long as the findings are published. How would you evaluate this claim based on the course material?",
     opts: [
-      "Whether effort will lead to performance, and performance will lead to a valued reward",
-      "The size of the project's budget alone",
-      "The project manager's personal popularity",
-      "The number of team members assigned to a task"
+      "The claim is correct because publication validates research",
+      "The claim is flawed because verifiability through replication or alternative analysis is essential for confirming, revising, or rejecting results",
+      "The claim is correct because replication is only for basic research",
+      "The claim is flawed because only quantitative research requires replication"
     ],
-    ans: 0
+    ans: 1
   },
   {
-    q: "Power derived from respect and loyalty earned through personal relationships and character is called:",
+    q: "The main purpose of fundamental (basic) research is to:",
     opts: [
-      "Legitimate power",
-      "Coercive power",
-      "Reward power",
-      "Referent power"
+      "Solve immediate practical problems",
+      "Train students in research methods",
+      "Obtain empirical data to formulate, expand, or evaluate a theory",
+      "Solve local community problems"
+    ],
+    ans: 2
+  },
+  {
+    q: "A pharmaceutical company conducts a study to test whether a new drug reduces blood pressure in hypertensive patients. This is an example of:",
+    opts: [
+      "Basic research",
+      "Historical research",
+      "Ethnography",
+      "Applied research"
     ],
     ans: 3
   },
   {
-    q: "The Thomas-Kilmann model identifies how many conflict-handling styles?",
+    q: "Which statement best explains the relationship between basic and applied research?",
     opts: [
-      "Three",
-      "Four",
-      "Six",
-      "Five"
+      "There is a sharp line of demarcation between them",
+      "Basic research is superior to applied research",
+      "There is no sharp line of demarcation; applications of theory help solve practical problems, and basic research can depend on applied research findings",
+      "Applied research is always conducted after basic research is completed"
+    ],
+    ans: 2
+  },
+  {
+    q: "Quantitative research is typically used to answer questions about:",
+    opts: [
+      "The nature of phenomena with the purpose of describing and understanding",
+      "Relationships among measured variables with the purpose of explaining, predicting, and controlling phenomena",
+      "Historical events through document analysis",
+      "Cultural groups in natural settings"
+    ],
+    ans: 1
+  },
+  {
+    q: "A researcher wants to understand the lived experiences of cancer survivors from their own perspectives. Which approach is most appropriate?",
+    opts: [
+      "Quantitative research",
+      "True-experimental research",
+      "Qualitative research",
+      "Correlational research"
+    ],
+    ans: 2
+  },
+  {
+    q: "Which of the following pairs correctly matches the research type with its description?",
+    opts: [
+      "Action research – A statistical investigation of the relationship between factors",
+      "Grounded theory – A survey method to describe incidence and frequency",
+      "Phenomenological research – An experimental study based on random assignment",
+      "Ethnography – In-depth study of an intact cultural group in a natural setting"
     ],
     ans: 3
   },
   {
-    q: "Project managers typically spend the majority of their working time:",
+    q: "A type of applied research that focuses on finding a solution to a local problem in a local setting is called:",
     opts: [
-      "Performing technical tasks alone",
-      "Filling out tax forms",
-      "Communicating: writing reports, holding meetings, negotiating, and briefing sponsors",
-      "Attending unrelated training courses"
-    ],
-    ans: 2
-  },
-  {
-    q: "In the basic communication process model described in the note, the person who encodes and transmits a message is called the:",
-    opts: [
-      "Sender",
-      "Receiver",
-      "Channel",
-      "Feedback loop"
-    ],
-    ans: 0
-  },
-  {
-    q: "Brief, structured meetings focused on progress, plans, and obstacles, often conducted daily, are known as:",
-    opts: [
-      "Status/stand-up meetings",
-      "Change Control Board meetings",
-      "Project audits",
-      "Procurement negotiations"
-    ],
-    ans: 0
-  },
-  {
-    q: "The number of possible communication channels in a project team of n people is:",
-    opts: [
-      "n²",
-      "2n",
-      "n(n − 1)/2",
-      "n + 1"
-    ],
-    ans: 2
-  },
-  {
-    q: "In the communication process, the receiver turning the message back into meaning is known as:",
-    opts: [
-      "Decoding",
-      "Encoding",
-      "Transmitting",
-      "Filtering"
-    ],
-    ans: 0
-  },
-  {
-    q: "Adding people to a project multiplies coordination effort mainly because:",
-    opts: [
-      "Each person needs a separate budget",
-      "Meetings become shorter",
-      "The number of communication channels grows much faster than the team",
-      "Feedback is no longer possible"
-    ],
-    ans: 2
-  },
-  {
-    q: "Recording decisions and action items from every meeting and circulating minutes promptly is an example of:",
-    opts: [
-      "Information overload",
-      "Documentation discipline",
-      "Active listening",
-      "Noise"
+      "Correlational research",
+      "Action research",
+      "Ethnography",
+      "Historical research"
     ],
     ans: 1
   },
   {
-    q: "A feasibility study checks whether an idea is:",
+    q: "A researcher observes existing causal-comparative relationships and searches back through data for plausible causal factors without manipulating variables. This describes:",
     opts: [
-      "Only financially viable",
-      "Popular with the general public",
-      "Cheaper than all competitors' projects",
-      "Technically possible, financially viable, legally permissible, and operationally practical"
+      "True-experimental research",
+      "Quasi-experimental research",
+      "Expost facto or evaluation research",
+      "Action research"
+    ],
+    ans: 2
+  },
+  {
+    q: "Which of the following research types would be most appropriate for studying the surface relationship between two factors without probing for causal reasons?",
+    opts: [
+      "Ethnography",
+      "Grounded theory",
+      "Correlational research",
+      "Phenomenological research"
+    ],
+    ans: 2
+  },
+  {
+    q: "A researcher wants to derive theory through multiple stages of data collection and interpretation. Which qualitative research type should be used?",
+    opts: [
+      "Historical research",
+      "Case and field study research",
+      "Descriptive survey",
+      "Grounded theory research"
     ],
     ans: 3
   },
   {
-    q: "Anyone who can affect, or is affected by, a project (such as sponsors, users, or regulators) is called a:",
+    q: "The three hierarchical purposes of research are:",
     opts: [
-      "Contractor",
-      "Stakeholder",
-      "Auditor",
-      "Vendor"
+      "Training, problem solving, and search for truth",
+      "Observation, measurement, and analysis",
+      "Basic research, applied research, and action research",
+      "Description, explanation, and prediction"
     ],
-    ans: 1
+    ans: 0
   },
   {
-    q: "Some projects are undertaken regardless of financial return because they are compulsory or strategically essential; this is called:",
+    q: "Generalizations in research are drawn primarily on which two bases?",
     opts: [
-      "Scope creep",
-      "Strategic alignment / must-do analysis",
-      "Resource smoothing",
-      "Quality assurance"
+      "Personal opinions and beliefs",
+      "Library research and internet browsing",
+      "Repeated observations in various situations and applications of statistical designs where variables are statistically controlled",
+      "Interviews and questionnaires"
     ],
-    ans: 1
+    ans: 2
   },
   {
-    q: "A project charter is typically signed off by the:",
+    q: "A researcher claims that his study \"proves\" a theory beyond any doubt. Based on the course material, how would you evaluate this claim?",
     opts: [
-      "Newest team member",
-      "Project sponsor",
-      "External auditor",
-      "Competing vendor"
-    ],
-    ans: 1
-  },
-  {
-    q: "The activity of gathering the detailed needs of stakeholders through interviews, surveys, and workshops is called:",
-    opts: [
-      "Resource levelling",
-      "Quality assurance",
-      "Contract closure",
-      "Collecting requirements"
+      "The claim is valid because research proves theories",
+      "The claim is valid because statistical significance guarantees truth",
+      "The claim is valid if the study used random sampling",
+      "The claim is problematic because research emphasizes testing the hypothesis, not proving it; objectivity requires allowing data and logic to lead to conclusions"
     ],
     ans: 3
   },
   {
-    q: "A work breakdown structure (WBS) divides the project work by:",
+    q: "If you were to design a study to investigate the effectiveness of e-banking on customer satisfaction in Nigerian banks, which combination of research types would be most appropriate?",
     opts: [
-      "Hierarchical decomposition into smaller deliverables and work packages",
-      "Chronological sequence of meetings",
-      "Staff seniority",
-      "Supplier ranking"
+      "Pure historical research and ethnography",
+      "Applied research with a descriptive survey approach",
+      "Basic research with phenomenological approach",
+      "Action research with grounded theory"
     ],
-    ans: 0
+    ans: 1
   },
   {
-    q: "Which of the following is listed as a common problem in project scheduling?",
+    q: "A researcher conducts a study on risk management practices in banks by studying the differences in application of different aspects of risk management. This is an example of research as:",
     opts: [
-      "Perfect estimation based entirely on historical data",
-      "Complete absence of dependencies between activities",
-      "Poor estimation, where durations are guessed rather than based on data or expert judgement",
-      "Excessive updating of the schedule"
+      "Training",
+      "Search for truth",
+      "Problem solving",
+      "Theory building"
     ],
     ans: 2
   },
   {
-    q: "Scheduling two activities that both need the same specialised person or equipment at the same time creates a:",
+    q: "The statement \"significant at 0.05 level\" in research means:",
     opts: [
-      "Scope statement",
-      "Change request",
-      "Quality audit",
-      "Resource conflict"
+      "The results are 5% significant",
+      "There is a 95% chance of error",
+      "The hypothesis is proven",
+      "Such an instance will happen in 95% of cases and to that extent the phenomenon is generalizable"
     ],
     ans: 3
   },
   {
-    q: "A Gantt chart represents each activity as:",
+    q: "Which of the following sequences correctly represents the scientific approach to research?",
     opts: [
-      "A horizontal bar whose position and length show start date, end date, and duration",
-      "A node in a network diagram",
-      "A single point on a probability-impact matrix",
-      "A row in a risk register only"
-    ],
-    ans: 0
-  },
-  {
-    q: "In an Activity-on-Arrow (AOA) network diagram:",
-    opts: [
-      "Each activity is represented by a box",
-      "There are no arrows used at all",
-      "Each activity is represented by an arrow, and nodes represent events",
-      "Nodes represent the project budget"
-    ],
-    ans: 2
-  },
-  {
-    q: "In the PERT technique, three time estimates are collected for each activity, namely:",
-    opts: [
-      "Planned, earned, and actual",
-      "Fixed, variable, and marginal",
-      "Optimistic, most likely, and pessimistic",
-      "Forward, backward, and lateral"
-    ],
-    ans: 2
-  },
-  {
-    q: "A key risk specifically associated with fast-tracking is that:",
-    opts: [
-      "It always reduces total project cost",
-      "Work may need to be redone if an earlier activity later requires a change",
-      "It has no effect on project risk at all",
-      "It can only be applied to non-critical activities"
+      "Observation → Hypothesis derivation → Problem clarification → Design development → Hypothesis verification → Results refinement",
+      "Problem identification → Observation → Hypothesis → Design → Verification → Integration",
+      "Hypothesis → Observation → Problem → Design → Verification",
+      "Design → Observation → Hypothesis → Problem → Verification"
     ],
     ans: 1
   },
   {
-    q: "Which of the following best distinguishes a Gantt chart from a network diagram, per the lecture note?",
+    q: "A student submits a research proposal that lacks a clear statement of the problem. Based on the eight characteristics of research, which characteristic is violated?",
     opts: [
-      "A Gantt chart cannot show activity duration",
-      "Network diagrams are never used in project scheduling",
-      "A network diagram emphasises logical dependencies, while a Gantt chart emphasises timing on a time axis",
-      "Gantt charts and network diagrams are exactly the same tool with different names"
+      "Research is cyclical or helical",
+      "Research accepts certain critical assumptions",
+      "Research requires a clear articulation of a goal",
+      "Research requires the collection and interpretation of data"
     ],
     ans: 2
   },
   {
-    q: "Using PERT, an activity with O = 4, M = 6 and P = 14 months has an expected time of:",
+    q: "If a researcher wants to study the behavior of a cultural group in its natural setting over an extended period, the most suitable research type is:",
     opts: [
-      "6 months",
-      "8 months",
-      "9 months",
-      "7 months"
+      "Action research",
+      "Correlational research",
+      "True-experimental research",
+      "Ethnography"
     ],
     ans: 3
   },
   {
-    q: "Some texts add a fourth resource category, recognising that access to accurate data, expertise, and lessons from previous projects is itself a resource. This category is called:",
+    q: "The type of qualitative research that attempts to understand participants' perspectives and views of social realities is called:",
     opts: [
-      "Information/knowledge resources",
-      "Time",
-      "Legal resources",
-      "Political resources"
+      "Ethnography",
+      "Phenomenological research",
+      "Grounded theory research",
+      "Historical research"
     ],
-    ans: 0
+    ans: 1
   },
   {
-    q: "A Responsibility Assignment Matrix (RAM), of which the RACI chart is one form, is used mainly to:",
+    q: "According to the course material, the broad goal of science is to:",
     opts: [
-      "Make resource assignments explicit and avoid duplication or gaps",
-      "Estimate project cost",
-      "Calculate the critical path",
-      "Draft the project charter"
-    ],
-    ans: 0
-  },
-  {
-    q: "The key distinction between resource levelling and resource smoothing, according to the note, is that:",
-    opts: [
-      "Levelling may extend the project finish date; smoothing never does",
-      "Smoothing may extend the project finish date; levelling never does",
-      "Both always extend the project finish date",
-      "Neither ever affects the project finish date"
-    ],
-    ans: 0
-  },
-  {
-    q: "Using the actual cost of a similar past project, scaled for differences, is called:",
-    opts: [
-      "Bottom-up estimating",
-      "Parametric estimating",
-      "Analogous estimating",
-      "Three-point estimating"
+      "Collect as much data as possible",
+      "Publish research papers",
+      "Understand natural phenomena",
+      "Develop new technologies"
     ],
     ans: 2
   },
   {
-    q: "Which cost estimating technique is described as slower but generally more accurate than the others?",
+    q: "To understand natural phenomena, three basic steps are recognized. Which of the following is NOT one of them?",
     opts: [
-      "Analogous estimating",
-      "Bottom-up estimating",
-      "Parametric estimating alone",
-      "Guesswork"
-    ],
-    ans: 1
-  },
-  {
-    q: "Earned Value (EV) is best defined as:",
-    opts: [
-      "What was actually spent, regardless of work completed",
-      "The budgeted cost of work scheduled to be done",
-      "The budgeted cost of work actually completed by a given date",
-      "The total project profit"
-    ],
-    ans: 2
-  },
-  {
-    q: "According to the quality management distinction, Quality Control is about:",
-    opts: [
-      "The process only",
-      "The organisational structure",
-      "The product (is this specific output correct?)",
-      "The communication plan"
-    ],
-    ans: 2
-  },
-  {
-    q: "A Pareto Chart visualises which general rule?",
-    opts: [
-      "The 50/50 rule",
-      "The 80/20 rule",
-      "The 90/10 rule",
-      "The triple constraint"
-    ],
-    ans: 1
-  },
-  {
-    q: "The idea behind the Pareto Chart is that roughly 80% of defects/problems usually come from about:",
-    opts: [
-      "80% of the causes",
-      "20% of the causes",
-      "50% of the causes",
-      "100% of the causes"
-    ],
-    ans: 1
-  },
-  {
-    q: "Training, process design, and quality planning are examples of which cost category?",
-    opts: [
-      "Appraisal costs",
-      "Prevention costs",
-      "Internal failure costs",
-      "External failure costs"
-    ],
-    ans: 1
-  },
-  {
-    q: "The cost of conformance includes:",
-    opts: [
-      "Internal and external failure costs",
-      "Rework and scrap only",
-      "Warranty claims only",
-      "Prevention and appraisal costs"
+      "Accurate description",
+      "Explaining specified conditions necessary to obtain the phenomenon for easy prediction",
+      "Organizing available evidence supporting the phenomenon",
+      "Developing new theories without empirical evidence"
     ],
     ans: 3
   },
   {
-    q: "An issue, as distinguished from a risk, is best described as:",
+    q: "The relationship between facts and theories in scientific investigation can best be described as:",
     opts: [
-      "An event that might happen in the future",
-      "A positive opportunity only",
-      "A type of quality tool",
-      "A problem that has already happened"
+      "Facts are irrelevant to theories",
+      "Theories always precede facts",
+      "Facts and theories are unrelated concepts",
+      "Facts are the building blocks of theories, and theories organize and explain facts"
     ],
     ans: 3
   },
   {
-    q: "Good risk management, according to the note, manages:",
+    q: "A hypothesis is best defined as:",
     opts: [
-      "Only negative risks",
-      "Only positive risks",
-      "Both threats and opportunities",
-      "Neither threats nor opportunities"
+      "A proven fact",
+      "A tentative explanation or prediction that can be tested",
+      "A final conclusion",
+      "A personal opinion"
+    ],
+    ans: 1
+  },
+  {
+    q: "A researcher observes that students who study regularly perform better in exams and formulates a testable statement about this relationship. This statement is a:",
+    opts: [
+      "Fact",
+      "Theory",
+      "Hypothesis",
+      "Conclusion"
     ],
     ans: 2
   },
   {
-    q: "\"Passive acceptance\" of a risk describes a situation where:",
+    q: "Which of the following distinguishes a theory from a hypothesis?",
     opts: [
-      "A contingency reserve of time or money is specifically set aside",
-      "The risk is transferred to an insurance company",
-      "The risk is eliminated entirely",
-      "No special action is taken because the risk is considered minor"
+      "A theory is tentative while a hypothesis is proven",
+      "A hypothesis is more complex than a theory",
+      "There is no difference between them",
+      "A theory is a well-substantiated explanation supported by evidence while a hypothesis is a testable prediction"
     ],
     ans: 3
   },
   {
-    q: "For positive risks (opportunities), the strategy that mirrors \"avoid\" for threats is called:",
+    q: "The purpose of theory in research includes all EXCEPT:",
     opts: [
-      "Exploit",
-      "Enhance",
-      "Share",
-      "Mitigate"
-    ],
-    ans: 0
-  },
-  {
-    q: "A well-written risk statement follows which form?",
-    opts: [
-      "Cause–event–effect",
-      "Problem–solution",
-      "Input–output",
-      "Plan–do–check"
-    ],
-    ans: 0
-  },
-  {
-    q: "Which of the following best distinguishes a project from routine operations?",
-    opts: [
-      "A project is always larger and more expensive",
-      "A project is temporary and produces a unique output",
-      "Operations require planning while projects do not",
-      "Operations have a fixed start and end date"
-    ],
-    ans: 1
-  },
-  {
-    q: "Developing the tenth branch of a bank is still considered a project because:",
-    opts: [
-      "Banking is always project-based work",
-      "The location, team, and constraints differ from previous branches",
-      "It repeats the same output indefinitely",
-      "It requires no budget limits"
-    ],
-    ans: 1
-  },
-  {
-    q: "Developing project details in increasing levels of detail as more information becomes available is known as:",
-    opts: [
-      "Progressive elaboration",
-      "Scope creep",
-      "Resource smoothing",
-      "Gold plating"
-    ],
-    ans: 0
-  },
-  {
-    q: "In the triple constraint (iron triangle), adding extra scope without increasing time or cost usually forces a compromise on:",
-    opts: [
-      "Stakeholder identity",
-      "Quality",
-      "Project duration alone",
-      "Organisational structure"
-    ],
-    ans: 1
-  },
-  {
-    q: "According to Katz’s skill grouping, which skill set is often cited as most decisive because project managers spend most of their time communicating with people?",
-    opts: [
-      "Technical skills",
-      "Human/interpersonal skills",
-      "Conceptual/business skills",
-      "Financial accounting skills"
-    ],
-    ans: 1
-  },
-  {
-    q: "Which hierarchy accurately represents the relationship among portfolio, programme, and project?",
-    opts: [
-      "Project ⊃ Programme ⊃ Portfolio",
-      "Programme ⊃ Portfolio ⊃ Project",
-      "Portfolio ⊃ Programme ⊃ Project",
-      "Portfolio ⊃ Project ⊃ Programme"
-    ],
-    ans: 2
-  },
-  {
-    q: "A group of related projects managed together to obtain benefits not available when managed separately is a:",
-    opts: [
-      "Portfolio",
-      "Programme",
-      "Work package",
-      "Sub-project"
-    ],
-    ans: 1
-  },
-  {
-    q: "On day one in a new organisation, asking \"who controls the budget?\" and \"who assigns and appraises the people?\" primarily helps a project manager determine:",
-    opts: [
-      "The project’s critical path",
-      "How much real authority the role carries",
-      "The required discount rate for NPV",
-      "The appropriate statistical sampling size"
-    ],
-    ans: 1
-  },
-  {
-    q: "Which of the following is an example of operations rather than a project?",
-    opts: [
-      "Building a new university hostel",
-      "Migrating a library catalogue to a new system",
-      "Processing daily bank transactions",
-      "Writing and defending a final-year thesis"
-    ],
-    ans: 2
-  },
-  {
-    q: "While the PMLC focuses on how project work is organised and controlled, the SDLC focuses on:",
-    opts: [
-      "Vendor contract payments",
-      "What technical system is being built, from feasibility to maintenance",
-      "Staff salary appraisals",
-      "Organisational chart design"
-    ],
-    ans: 1
-  },
-  {
-    q: "Which of the following belongs to a project’s external context?",
-    opts: [
-      "Organisational structure",
-      "Internal IT security policy",
-      "National data-protection legislation",
-      "Availability of internal staff"
-    ],
-    ans: 2
-  },
-  {
-    q: "Which of the following belongs to a project’s internal context?",
-    opts: [
-      "Inflation and exchange rates",
-      "Market competition",
-      "The organisation’s culture and risk appetite",
-      "Government policy on internet data costs"
-    ],
-    ans: 2
-  },
-  {
-    q: "In which process group is the project charter produced and key stakeholders initially identified?",
-    opts: [
-      "Planning",
-      "Initiating",
-      "Executing",
-      "Monitoring and Controlling"
-    ],
-    ans: 1
-  },
-  {
-    q: "Which process group overlaps with execution and runs from the start of work until closing to track variances and manage changes?",
-    opts: [
-      "Initiating",
-      "Planning",
-      "Monitoring and Controlling",
-      "Closing"
-    ],
-    ans: 2
-  },
-  {
-    q: "Documenting lessons learned, handing over deliverables, and closing contracts occur mainly during:",
-    opts: [
-      "Initiating",
-      "Planning",
-      "Executing",
-      "Closing"
+      "Describing phenomena",
+      "Explaining relationships",
+      "Predicting outcomes",
+      "Guaranteeing absolute certainty"
     ],
     ans: 3
   },
   {
-    q: "Across the project lifecycle, stakeholders’ ability to influence the project is highest at the start, whereas the cost of making changes:",
+    q: "A researcher claims his theory cannot be tested or falsified. How would you evaluate this claim based on the course material?",
     opts: [
-      "Stays constant throughout",
-      "Decreases steadily toward completion",
-      "Rises as the project progresses",
-      "Drops to zero during execution"
+      "The claim is acceptable because theories cannot be tested",
+      "The claim is flawed because a key purpose of theory is to generate testable hypotheses and predictions",
+      "The claim is valid because theories are abstract",
+      "The claim is valid if the theory is complex"
+    ],
+    ans: 1
+  },
+  {
+    q: "When a researcher develops a theory, which of the following is NOT a recommended step?",
+    opts: [
+      "Reviewing existing literature",
+      "Formulating hypotheses",
+      "Ignoring contradictory evidence",
+      "Collecting and analyzing data"
     ],
     ans: 2
   },
   {
-    q: "Which characteristic is more typical of an agile approach than a predictive (\"waterfall\") approach?",
+    q: "The levels of theorizing in research range from:",
     opts: [
-      "Detailed plan fixed completely up front",
-      "Working increments delivered regularly in short cycles",
-      "Main deliverable produced only at the very end",
-      "Best suited only to static, unchanging requirements"
-    ],
-    ans: 1
-  },
-  {
-    q: "Which knowledge area coordinates all other project management areas into one coherent whole?",
-    opts: [
-      "Scope Management",
-      "Integration Management",
-      "Resource Management",
-      "Quality Management"
-    ],
-    ans: 1
-  },
-  {
-    q: "Which of the following is a typical output of the Planning process group?",
-    opts: [
-      "Project charter",
-      "Accepted final deliverable",
-      "Work breakdown structure (WBS) and schedule",
-      "Closed vendor contracts"
-    ],
-    ans: 2
-  },
-  {
-    q: "In a RACI chart, what rule applies to the Accountable (A) role for any given task?",
-    opts: [
-      "Every task should have at least two Accountable people",
-      "Every task should have exactly one Accountable person",
-      "No task needs an Accountable person if Responsible is assigned",
-      "Every team member should be Accountable for all tasks"
-    ],
-    ans: 1
-  },
-  {
-    q: "In Herzberg’s Two-Factor Theory, salary and working conditions are classified as:",
-    opts: [
-      "Motivators",
-      "Hygiene factors",
-      "Referent rewards",
-      "Expectancy drivers"
-    ],
-    ans: 1
-  },
-  {
-    q: "According to Herzberg’s Two-Factor Theory, providing strong motivators such as recognition, responsibility, and growth primarily:",
-    opts: [
-      "Prevents basic workplace dissatisfaction",
-      "Creates genuine engagement and satisfaction",
-      "Replaces the need for fair working conditions",
-      "Eliminates all team conflict"
-    ],
-    ans: 1
-  },
-  {
-    q: "In Vroom’s Expectancy Theory, if a team member believes their effort will not lead to performance (low expectancy), what happens to motivation?",
-    opts: [
-      "It increases automatically",
-      "It remains unaffected if valence is high",
-      "It collapses because motivation is multiplicative",
-      "It shifts to referent power"
-    ],
-    ans: 2
-  },
-  {
-    q: "Which leadership style gives the team wide latitude and works best with skilled, self-directed teams, though it risks drift without guidance?",
-    opts: [
-      "Autocratic",
-      "Laissez-faire",
-      "Coercive",
-      "Bureaucratic"
-    ],
-    ans: 1
-  },
-  {
-    q: "Leadership that inspires team members around a shared vision to achieve commitment beyond the minimum is called:",
-    opts: [
-      "Transactional leadership",
-      "Transformational leadership",
-      "Autocratic leadership",
-      "Laissez-faire leadership"
-    ],
-    ans: 1
-  },
-  {
-    q: "When a project manager has weak formal authority over borrowed staff, which two power sources are generally most reliable long term?",
-    opts: [
-      "Coercive and legitimate power",
-      "Reward and coercive power",
-      "Expert and referent power",
-      "Legitimate and punitive power"
-    ],
-    ans: 2
-  },
-  {
-    q: "In the Thomas-Kilmann model, which conflict-handling style is best when an issue is important and will keep recurring throughout the project?",
-    opts: [
-      "Avoiding",
-      "Collaborating",
-      "Accommodating",
-      "Competing"
-    ],
-    ans: 1
-  },
-  {
-    q: "In Tuckman’s team development model, team members begin to agree on ways of working and build trust during:",
-    opts: [
-      "Forming",
-      "Storming",
-      "Norming",
-      "Adjourning"
-    ],
-    ans: 2
-  },
-  {
-    q: "For a project team split across time zones like Lagos (UTC+1) and Beijing (UTC+8), which practice helps manage limited overlapping hours?",
-    opts: [
-      "Scheduling all meetings at 02:00 Lagos time",
-      "Rotating meeting times fairly and relying on clear written documentation",
-      "Avoiding all asynchronous tools",
-      "Eliminating communication protocols"
-    ],
-    ans: 1
-  },
-  {
-    q: "In the Shannon–Weaver communication model, anything that distorts a message between sender and receiver is called:",
-    opts: [
-      "Feedback",
-      "Decoding",
-      "Noise",
-      "Encoding"
-    ],
-    ans: 2
-  },
-  {
-    q: "In the communication process, what turns one-way transmission into real communication by confirming whether a message was understood?",
-    opts: [
-      "Noise",
-      "Feedback",
-      "Channel selection",
-      "Filtering"
-    ],
-    ans: 1
-  },
-  {
-    q: "Using technical terms like \"metadata schemas\" with non-technical executives without explanation illustrates a:",
-    opts: [
-      "Physical barrier",
-      "Language and jargon barrier",
-      "Storage barrier",
-      "Feedback loop"
-    ],
-    ans: 1
-  },
-  {
-    q: "How many possible two-person communication channels exist in a project team of 10 people?",
-    opts: [
-      "20",
-      "45",
-      "90",
-      "100"
-    ],
-    ans: 1
-  },
-  {
-    q: "If a project team grows from 13 people to 16 people, how many additional communication channels are created?",
-    opts: [
-      "3",
-      "42",
-      "78",
-      "120"
-    ],
-    ans: 1
-  },
-  {
-    q: "On Mendelow’s power–interest grid, a stakeholder with high power and high interest should be:",
-    opts: [
-      "Monitored",
-      "Kept informed",
-      "Managed closely",
-      "Kept satisfied only"
-    ],
-    ans: 2
-  },
-  {
-    q: "On Mendelow’s power–interest grid, a stakeholder with high power and low interest (such as a fund-releasing bursary) is typically:",
-    opts: [
-      "Managed closely",
-      "Kept satisfied",
-      "Monitored only",
-      "Ignored"
-    ],
-    ans: 1
-  },
-  {
-    q: "Which of the following is NOT one of the six elements of a communication management plan listed in the lecture note?",
-    opts: [
-      "Format and frequency",
-      "Sender/owner and method of storage",
-      "Stakeholder and content",
-      "Vendor tax clearance certificate"
+      "Simple to complex",
+      "Empirical to abstract",
+      "Specific to general",
+      "All of the above"
     ],
     ans: 3
   },
   {
-    q: "A team culture where members can raise bad news or concerns early without fear of blame reflects:",
+    q: "At the lowest level of theorizing, research typically involves:",
     opts: [
-      "Gold plating",
-      "Psychological safety",
-      "Resource levelling",
-      "Scope creep"
-    ],
-    ans: 1
-  },
-  {
-    q: "In the TELOS feasibility framework, the \"L\" and \"O\" stand for:",
-    opts: [
-      "Leadership and Operations",
-      "Legal and Operational",
-      "Logistics and Output",
-      "Liability and Oversight"
-    ],
-    ans: 1
-  },
-  {
-    q: "Why is project initiation considered the cheapest stage to stop a weak project?",
-    opts: [
-      "No feasibility study has been done yet",
-      "Changes and cancellations early in the project cost far less than late changes",
-      "The project charter prevents further spending",
-      "Team members are not yet paid"
-    ],
-    ans: 1
-  },
-  {
-    q: "A project requires an initial investment of ₦6 million and generates a constant cash inflow of ₦1.5 million per year. What is its payback period?",
-    opts: [
-      "2.5 years",
-      "3.0 years",
-      "4.0 years",
-      "6.0 years"
+      "Abstract conceptual frameworks",
+      "Grand theoretical systems",
+      "Empirical generalizations based on observed data",
+      "Meta-theoretical analysis"
     ],
     ans: 2
   },
   {
-    q: "Which financial selection method discounts future cash flows to present value using a required rate of return?",
+    q: "A researcher is investigating the relationship between social media usage and academic performance among university students. Which sequence of scientific activities should the researcher follow?",
     opts: [
-      "Payback period",
-      "Net present value (NPV)",
-      "Return on investment (ROI)",
-      "Break-even analysis"
-    ],
-    ans: 1
-  },
-  {
-    q: "A project is generally acceptable under the Internal Rate of Return (IRR) criterion when its IRR is:",
-    opts: [
-      "Equal to zero",
-      "Lower than the payback period",
-      "Higher than the organisation’s required rate of return",
-      "Equal to the total cost"
-    ],
-    ans: 2
-  },
-  {
-    q: "In a weighted scoring model, the weights assigned to evaluation criteria should:",
-    opts: [
-      "Sum to 1.00 (or 100%)",
-      "Be equal for every criterion",
-      "Ignore strategic fit",
-      "Be set by one person unilaterally"
-    ],
-    ans: 0
-  },
-  {
-    q: "Which of the following is a specific, testable requirement rather than a vague wish?",
-    opts: [
-      "\"The repository must be fast\"",
-      "\"The repository must return search results within three seconds\"",
-      "\"The system should look modern\"",
-      "\"Users should like the interface\""
-    ],
-    ans: 1
-  },
-  {
-    q: "Which three documents together make up the scope baseline?",
-    opts: [
-      "Charter, risk register, and issue log",
-      "Approved scope statement, WBS, and WBS dictionary",
-      "Gantt chart, PERT table, and resource histogram",
-      "Communication plan, RACI chart, and SLA"
-    ],
-    ans: 1
-  },
-  {
-    q: "According to the WBS guidelines in the lecture note, what does the 100% rule state?",
-    opts: [
-      "100% of work packages must take 100 hours",
-      "The WBS includes 100% of project work (and nothing outside it), with child elements summing to 100% of their parent",
-      "Every team member must work 100% full-time",
-      "100% of scope changes must be approved"
-    ],
-    ans: 1
-  },
-  {
-    q: "When a project team adds extra features the client never requested in an effort to impress them, this is called:",
-    opts: [
-      "Scope validation",
-      "Gold plating",
-      "Fast-tracking",
-      "Parametric estimating"
-    ],
-    ans: 1
-  },
-  {
-    q: "Underestimating task durations because planners focus on a best-case scenario is known as:",
-    opts: [
-      "The planning fallacy",
-      "Critical path float",
-      "Resource smoothing",
-      "Quality assurance"
-    ],
-    ans: 0
-  },
-  {
-    q: "Which activity dependency means Activity B cannot start until Activity A finishes?",
-    opts: [
-      "Start-to-Start (SS)",
-      "Finish-to-Start (FS)",
-      "Finish-to-Finish (FF)",
-      "Start-to-Finish (SF)"
-    ],
-    ans: 1
-  },
-  {
-    q: "In project scheduling, a milestone is best defined as:",
-    opts: [
-      "The longest activity on the critical path",
-      "A significant event or point in the schedule with zero duration",
-      "A task with high float",
-      "A crash cost slope"
-    ],
-    ans: 1
-  },
-  {
-    q: "In an Activity-on-Node (AON) network diagram, how are activities and dependencies represented?",
-    opts: [
-      "Activities are arrows; nodes are budgets",
-      "Activities are boxes (nodes); arrows show dependencies",
-      "Activities are bars; arrows show costs",
-      "Nodes are milestones; arrows have zero length"
-    ],
-    ans: 1
-  },
-  {
-    q: "In the Critical Path Method (CPM), an activity with ES = 4, EF = 9, LS = 7, and LF = 12 has a float of:",
-    opts: [
-      "2 days",
-      "3 days",
-      "4 days",
-      "5 days"
-    ],
-    ans: 1
-  },
-  {
-    q: "Why is the critical path important to a project manager?",
-    opts: [
-      "It is the path with the fewest activities",
-      "It determines the shortest possible project duration, and delays on it delay the project",
-      "It contains only activities with high float",
-      "It never changes even after schedule compression"
-    ],
-    ans: 1
-  },
-  {
-    q: "Using PERT, an activity with Optimistic (O) = 2 days, Most Likely (M) = 5 days, and Pessimistic (P) = 14 days has an expected time (TE) of:",
-    opts: [
-      "5.0 days",
-      "6.0 days",
-      "7.0 days",
-      "8.0 days"
-    ],
-    ans: 1
-  },
-  {
-    q: "Using the estimates O = 2, M = 5, and P = 14, what is the activity’s standard deviation (σ)?",
-    opts: [
-      "1.5 days",
-      "2.0 days",
-      "3.0 days",
-      "12.0 days"
-    ],
-    ans: 1
-  },
-  {
-    q: "When combining sequential PERT activities along a path to compute path uncertainty, which quantity is summed across the path?",
-    opts: [
-      "Standard deviations (σ) only",
-      "Variances (σ²)",
-      "Optimistic estimates (O) only",
-      "Float values"
-    ],
-    ans: 1
-  },
-  {
-    q: "Crashing shortens a schedule by adding resources to critical activities (usually increasing cost), whereas fast-tracking shortens a schedule by:",
-    opts: [
-      "Removing quality checks",
-      "Performing normally sequential activities in parallel, increasing rework risk",
-      "Extending the project deadline",
-      "Delaying critical path tasks"
-    ],
-    ans: 1
-  },
-  {
-    q: "When crashing a project network, why should you avoid crashing a non-critical activity first even if it has the lowest crash cost per day?",
-    opts: [
-      "Non-critical activities cannot be crashed",
-      "Shortening a non-critical activity does not shorten the overall project duration unless it makes another path critical",
-      "Non-critical activities always have zero float",
-      "Crashing non-critical tasks violates the 100% rule"
-    ],
-    ans: 1
-  },
-  {
-    q: "Which of the following best describes a consumable resource compared with a renewable resource?",
-    opts: [
-      "A staff member available each day",
-      "Materials or a fixed budget that are used up as work proceeds",
-      "A specialist with expert power",
-      "A resource calendar"
-    ],
-    ans: 1
-  },
-  {
-    q: "A bar chart showing the quantity of a resource required per time period, used to detect over-allocation, is a:",
-    opts: [
-      "Gantt chart",
-      "Resource histogram",
-      "Pareto chart",
-      "Fishbone diagram"
-    ],
-    ans: 1
-  },
-  {
-    q: "According to the lecture note, how does the accuracy range of cost estimates behave as a project moves from initiation to detailed planning?",
-    opts: [
-      "It widens from ±5% to ±75%",
-      "It narrows (from −25%/+75% ROM to −5%/+10% definitive)",
-      "It remains fixed at ±25%",
-      "It becomes less accurate once the WBS is finished"
-    ],
-    ans: 1
-  },
-  {
-    q: "What is the key difference between a contingency reserve and a management reserve?",
-    opts: [
-      "Contingency covers unknown risks; management covers known risks",
-      "Contingency covers known, accepted risks within the cost baseline; management covers unforeseen work outside the cost baseline under senior management",
-      "Both are held exclusively by the project sponsor for scope creep",
-      "Neither is part of the total project budget"
-    ],
-    ans: 1
-  },
-  {
-    q: "A project has PV = ₦4.0m, EV = ₦3.2m, and AC = ₦3.6m. What are its CPI and SPI?",
-    opts: [
-      "CPI = 0.89, SPI = 0.80 (over budget and behind schedule)",
-      "CPI = 1.13, SPI = 1.25 (under budget and ahead of schedule)",
-      "CPI = 0.80, SPI = 0.89 (under budget and behind schedule)",
-      "CPI = 1.25, SPI = 0.80 (over budget and ahead of schedule)"
-    ],
-    ans: 0
-  },
-  {
-    q: "Using BAC = ₦10m and CPI = 0.889 (from EV = 3.2, AC = 3.6), what is the forecast Estimate at Completion (EAC = BAC / CPI)?",
-    opts: [
-      "₦8.89 million",
-      "₦10.00 million",
-      "₦11.25 million",
-      "₦12.50 million"
-    ],
-    ans: 2
-  },
-  {
-    q: "When cumulative planned project expenditure is plotted against time, it typically forms an:",
-    opts: [
-      "Exponential decay curve",
-      "S-curve",
-      "Inverted U-curve",
-      "Straight vertical line"
-    ],
-    ans: 1
-  },
-  {
-    q: "In project management, quality is best defined as:",
-    opts: [
-      "Gold-plating a deliverable with extra features",
-      "Degree to which deliverables meet requirements and are fit for intended use",
-      "Choosing the highest-priced brand available",
-      "Eliminating all project documentation"
-    ],
-    ans: 1
-  },
-  {
-    q: "Two versions of a software product have the same intended use but different feature sets. In project quality terms, this difference is primarily one of:",
-    opts: [
-      "Grade",
-      "Contingency reserve",
-      "Schedule float",
-      "Resource levelling"
-    ],
-    ans: 0
-  },
-  {
-    q: "Which quality activity is proactive and process-focused, auditing whether agreed procedures are followed so defects are prevented?",
-    opts: [
-      "Quality control (QC)",
-      "Quality assurance (QA)",
-      "Statistical sampling",
-      "Variance reporting"
-    ],
-    ans: 1
-  },
-  {
-    q: "Which sequence represents Deming’s continuous improvement cycle?",
-    opts: [
-      "Plan–Check–Do–Act",
-      "Plan–Do–Check–Act (PDCA)",
-      "Do–Plan–Act–Check",
-      "Check–Plan–Do–Act"
-    ],
-    ans: 1
-  },
-  {
-    q: "Which tool is structured like a fish skeleton and used to explore root causes across categories such as people, methods, equipment, materials, software, and environment?",
-    opts: [
-      "Control chart",
-      "Cause-and-effect (fishbone/Ishikawa) diagram",
-      "Resource histogram",
-      "Gantt chart"
-    ],
-    ans: 1
-  },
-  {
-    q: "On a control chart with mean x̄ = 320 and standard deviation σ = 15, what are the Upper Control Limit (UCL = x̄ + 3σ) and Lower Control Limit (LCL = x̄ − 3σ)?",
-    opts: [
-      "UCL = 335, LCL = 305",
-      "UCL = 350, LCL = 290",
-      "UCL = 365, LCL = 275",
-      "UCL = 400, LCL = 240"
-    ],
-    ans: 2
-  },
-  {
-    q: "Which of the following is an external failure cost?",
-    opts: [
-      "Training staff on a new template",
-      "Weekly process audits",
-      "Re-scanning a flawed page caught internally before release",
-      "Handling user complaints and reputational damage after handover"
+      "Form hypothesis → Conduct survey → Analyze data → Draw conclusions",
+      "Design study → Collect data → Form hypothesis → Analyze → Conclude",
+      "Analyze data → Form hypothesis → Observe → Conclude",
+      "Observe phenomena → Identify problem → Form hypothesis → Design study → Collect data → Analyze → Verify → Integrate"
     ],
     ans: 3
   },
   {
-    q: "Why does the lecture note emphasise that prevention is cheaper than correction?",
+    q: "A researcher presents a theory that explains all human behavior but cannot be tested. Why is this theory considered problematic in scientific investigation?",
     opts: [
-      "Preventing defects avoids costlier rework, delays, and customer/user failures later",
-      "Quality planning requires zero budget",
-      "External failures always cost less than training",
-      "Inspection eliminates the need for standards"
-    ],
-    ans: 0
-  },
-  {
-    q: "Which of the following is a positive risk (opportunity)?",
-    opts: [
-      "A key supplier going bankrupt",
-      "A cheaper technology becoming available mid-project",
-      "Unexpected power outages during scanning",
-      "A sudden budget cut"
-    ],
-    ans: 1
-  },
-  {
-    q: "In qualitative risk analysis on a 5 × 5 matrix, a risk with Probability = 4 and Impact = 4 has a risk score of:",
-    opts: [
-      "8",
-      "12",
-      "16",
-      "20"
+      "It is too simple",
+      "It requires too much data",
+      "It cannot be verified or falsified, which undermines the scientific process",
+      "It is too specific"
     ],
     ans: 2
   },
   {
-    q: "Which technique calculates Expected Monetary Value (EMV = Pi × Ii) and is often used in decision trees or sizing contingency reserves?",
+    q: "Scientific method of thinking is considered useful in problem solving because:",
     opts: [
-      "Qualitative risk analysis",
-      "Quantitative risk analysis",
-      "Scope validation",
-      "Resource smoothing"
+      "It guarantees immediate solutions",
+      "It involves basic steps like problem identification, hypothesis formulation, observation, analysis, and conclusions",
+      "It eliminates the need for data",
+      "It relies on personal intuition"
     ],
     ans: 1
   },
   {
-    q: "In Worked Example 9.1, a scanner breakdown has a 0.4 probability of costing ₦5.0m without a service contract and ₦0 cost with a 0.6 probability of no failure. What is the EMV of having no contract?",
+    q: "A researcher identifies a problem in a community, formulates a hypothesis, collects data, analyzes it, and draws conclusions. This process is an example of:",
     opts: [
-      "−₦1.0 million",
-      "−₦2.0 million",
-      "−₦3.0 million",
-      "−₦5.0 million"
+      "Casual observation",
+      "Information gathering",
+      "Personal inquiry",
+      "Scientific investigation"
     ],
-    ans: 1
+    ans: 3
   },
   {
-    q: "Changing a project plan to eliminate a threat completely—such as choosing a more reliable supplier or dropping a risky feature—is which threat response?",
+    q: "Primary data in research refers to:",
     opts: [
-      "Mitigate",
-      "Transfer",
-      "Avoid",
-      "Accept"
+      "Data collected from published sources",
+      "Data from the internet only",
+      "Data collected firsthand from the original source",
+      "Data from government publications"
     ],
     ans: 2
   },
   {
-    q: "Buying insurance, using warranties/performance bonds, or signing a fixed-price contract to shift financial impact to a third party is:",
+    q: "A researcher conducts a survey by distributing questionnaires to respondents. This is an example of:",
     opts: [
-      "Avoidance",
-      "Transfer",
-      "Exploitation",
-      "Passive acceptance"
+      "Secondary data collection",
+      "Primary data collection",
+      "Historical research",
+      "Observational research"
     ],
     ans: 1
   },
   {
-    q: "Installing a backup generator to reduce the impact of power outages is an example of:",
+    q: "Which of the following is a major disadvantage of using questionnaires in data collection?",
     opts: [
-      "Mitigating a threat",
-      "Exploiting an opportunity",
-      "Passive acceptance",
-      "Gold plating"
+      "They are expensive to administer",
+      "They cannot be used for large samples",
+      "They cannot be standardized",
+      "Low response rate and inability to clarify ambiguous questions"
+    ],
+    ans: 3
+  },
+  {
+    q: "A Likert scale is commonly used to measure:",
+    opts: [
+      "Age of respondents",
+      "Attitudes and opinions on a continuum",
+      "Income levels",
+      "Geographic location"
+    ],
+    ans: 1
+  },
+  {
+    q: "A researcher wants to study sensitive topics like drug abuse among students. Which data collection method would be most appropriate and why?",
+    opts: [
+      "Face-to-face interviews because they build rapport and allow clarification",
+      "Group interviews because they save time",
+      "Self-administered anonymous questionnaires because they provide privacy and reduce social desirability bias",
+      "Observation because it is objective"
+    ],
+    ans: 2
+  },
+  {
+    q: "When a researcher uses existing records from hospitals to study disease patterns, the data collected is:",
+    opts: [
+      "Primary data",
+      "Experimental data",
+      "Observational data",
+      "Secondary data"
+    ],
+    ans: 3
+  },
+  {
+    q: "Which of the following best explains why pilot testing of research instruments is important?",
+    opts: [
+      "It increases the sample size",
+      "It helps identify ambiguities, validate the instrument, and improve reliability",
+      "It eliminates the need for sampling",
+      "It guarantees research success"
+    ],
+    ans: 1
+  },
+  {
+    q: "The type of validity that refers to the extent to which an instrument measures what it is intended to measure is:",
+    opts: [
+      "Reliability",
+      "Construct validity",
+      "Content validity",
+      "Criterion validity"
+    ],
+    ans: 2
+  },
+  {
+    q: "You are designing a study on customer satisfaction in a hotel. Which combination of data collection methods would provide the most comprehensive data?",
+    opts: [
+      "Observation only",
+      "Questionnaires for quantitative data and interviews for qualitative insights",
+      "Secondary data only",
+      "Experiment only"
+    ],
+    ans: 1
+  },
+  {
+    q: "A researcher argues that because a questionnaire has high reliability, it must also have high validity. How would you evaluate this claim?",
+    opts: [
+      "The claim is correct because reliability guarantees validity",
+      "The claim is correct for all quantitative research",
+      "The claim is flawed because validity is not important",
+      "The claim is flawed because a reliable instrument may consistently measure something other than what it intends to measure"
+    ],
+    ans: 3
+  },
+  {
+    q: "A researcher who wants to collect data from a large, geographically dispersed population with limited budget would most likely use:",
+    opts: [
+      "Face-to-face interviews",
+      "Focus group discussions",
+      "Mail or online questionnaires",
+      "Participant observation"
+    ],
+    ans: 2
+  },
+  {
+    q: "The main advantage of using interviews over questionnaires in data collection is:",
+    opts: [
+      "Interviews are cheaper",
+      "Interviews can reach more people",
+      "Interviews are more objective",
+      "Interviews allow for clarification, probing, and richer responses"
+    ],
+    ans: 3
+  },
+  {
+    q: "An observation schedule is a:",
+    opts: [
+      "List of questions for respondents",
+      "Structured guide used by observers to record behaviors systematically",
+      "Sampling frame",
+      "Data analysis technique"
+    ],
+    ans: 1
+  },
+  {
+    q: "A researcher wants to study the effectiveness of a new teaching method in a school. Which data collection approach would provide the strongest evidence?",
+    opts: [
+      "Anecdotal reports from teachers",
+      "Single observation of one class",
+      "Pre-test and post-test with a control group",
+      "Informal conversations with students"
+    ],
+    ans: 2
+  },
+  {
+    q: "When designing a questionnaire, which of the following is most important to ensure?",
+    opts: [
+      "Questions are long and detailed",
+      "All questions are open-ended",
+      "The questionnaire is as long as possible",
+      "Questions are clear, unambiguous, and free from leading language"
+    ],
+    ans: 3
+  },
+  {
+    q: "A structured interview is characterized by:",
+    opts: [
+      "Flexibility in questioning",
+      "Predetermined questions asked in a standardized order",
+      "No predetermined questions",
+      "Group discussion format"
+    ],
+    ans: 1
+  },
+  {
+    q: "An unstructured interview is most useful when:",
+    opts: [
+      "The researcher wants to test specific hypotheses",
+      "Large samples are required",
+      "The researcher wants to explore a topic in depth and allow respondents to express themselves freely",
+      "Statistical analysis is the primary goal"
+    ],
+    ans: 2
+  },
+  {
+    q: "Participant observation involves:",
+    opts: [
+      "Observing from a distance without interacting",
+      "Using questionnaires to collect data",
+      "Conducting experiments in a laboratory",
+      "The researcher becoming part of the group being studied"
+    ],
+    ans: 3
+  },
+  {
+    q: "Non-participant observation is advantageous because:",
+    opts: [
+      "It allows deep immersion in the group",
+      "It reduces observer bias and allows objective recording of behavior",
+      "It is always cheaper than participant observation",
+      "It eliminates the need for ethics approval"
+    ],
+    ans: 1
+  },
+  {
+    q: "A major disadvantage of observation as a data collection method is:",
+    opts: [
+      "It cannot capture nonverbal behavior",
+      "It cannot be used in natural settings",
+      "It is time-consuming and observers may introduce bias",
+      "It requires no training"
+    ],
+    ans: 2
+  },
+  {
+    q: "A researcher wants to study classroom interactions without influencing the participants. The most appropriate method is:",
+    opts: [
+      "Participant observation",
+      "Focus group interview",
+      "Questionnaire survey",
+      "Non-participant observation"
+    ],
+    ans: 3
+  },
+  {
+    q: "The main advantage of a focus group discussion is:",
+    opts: [
+      "It allows collection of data from many people at once and generates group interaction insights",
+      "It guarantees honest responses",
+      "It eliminates groupthink",
+      "It is always representative of the population"
     ],
     ans: 0
   },
   {
-    q: "Setting aside a contingency reserve of time or money for a known risk is called:",
+    q: "A researcher conducting interviews should avoid:",
     opts: [
-      "Avoidance",
-      "Active acceptance",
-      "Enhancement",
-      "Transfer"
+      "Establishing rapport with respondents",
+      "Asking leading questions that suggest desired answers",
+      "Using probes to clarify responses",
+      "Recording responses accurately"
     ],
     ans: 1
   },
   {
-    q: "A new risk created as a result of implementing a risk response (such as fuel-supply risk from installing a backup generator) is called a:",
+    q: "Which of the following is a key ethical consideration in observational research?",
     opts: [
-      "Trigger",
-      "Secondary risk",
-      "Residual risk",
-      "Baseline variance"
+      "Maximizing sample size",
+      "Using multiple observers",
+      "Obtaining informed consent and ensuring privacy of participants",
+      "Recording data in real-time"
+    ],
+    ans: 2
+  },
+  {
+    q: "A researcher observes that employees work slower when being watched. This phenomenon is known as:",
+    opts: [
+      "Observer bias",
+      "Placebo effect",
+      "Selection bias",
+      "Hawthorne effect"
+    ],
+    ans: 3
+  },
+  {
+    q: "A research problem is best defined as:",
+    opts: [
+      "A statement of the researcher's personal opinion",
+      "A clear expression of a gap in knowledge or a puzzling situation that requires investigation",
+      "A hypothesis that has been tested",
+      "A summary of research findings"
+    ],
+    ans: 1
+  },
+  {
+    q: "Which of the following is the first step in problem identification?",
+    opts: [
+      "Formulating a hypothesis",
+      "Collecting data",
+      "Recognizing that a problem exists",
+      "Analyzing results"
+    ],
+    ans: 2
+  },
+  {
+    q: "A good research problem should be:",
+    opts: [
+      "Vague and broad",
+      "Based solely on personal interest without regard to feasibility",
+      "Impossible to investigate",
+      "Specific, researchable, and feasible"
+    ],
+    ans: 3
+  },
+  {
+    q: "The statement \"The problem of this study is to determine the relationship between study habits and academic performance\" is an example of:",
+    opts: [
+      "A research hypothesis",
+      "A research problem statement",
+      "A research conclusion",
+      "A literature review"
+    ],
+    ans: 1
+  },
+  {
+    q: "When evaluating the feasibility of a research problem, a researcher should consider:",
+    opts: [
+      "Personal interest only",
+      "The popularity of the topic",
+      "Availability of resources, time constraints, and ethical considerations",
+      "Whether the results will be published"
+    ],
+    ans: 2
+  },
+  {
+    q: "Which of the following is NOT a criterion for a good research problem?",
+    opts: [
+      "It should be researchable",
+      "It should be original and contribute to knowledge",
+      "It should be solvable within available resources",
+      "It should be so broad that it covers all aspects of a field"
+    ],
+    ans: 3
+  },
+  {
+    q: "The significance of a research problem refers to:",
+    opts: [
+      "The number of pages in the research report",
+      "The statistical significance level",
+      "The sample size",
+      "The potential contribution of the study to knowledge, practice, or policy"
+    ],
+    ans: 3
+  },
+  {
+    q: "A researcher identifies that there is limited research on the use of mobile banking among rural dwellers in Nigeria. This represents:",
+    opts: [
+      "A research hypothesis",
+      "A research gap that can justify a research problem",
+      "A research conclusion",
+      "A sampling technique"
+    ],
+    ans: 1
+  },
+  {
+    q: "The scope of a research problem refers to:",
+    opts: [
+      "The theoretical framework",
+      "The statistical analysis plan",
+      "The boundaries and extent of the study in terms of variables, population, and context",
+      "The data collection method"
+    ],
+    ans: 2
+  },
+  {
+    q: "A researcher who formulates a problem that cannot be investigated within the available time and resources has violated the criterion of:",
+    opts: [
+      "Originality",
+      "Feasibility",
+      "Relevance",
+      "Clarity"
+    ],
+    ans: 1
+  },
+  {
+    q: "The research agenda typically begins with:",
+    opts: [
+      "Data analysis",
+      "Writing the conclusion",
+      "Sampling",
+      "Identifying a research problem"
+    ],
+    ans: 3
+  },
+  {
+    q: "The literature review in the research process serves to:",
+    opts: [
+      "Replace the need for data collection",
+      "Situate the study within existing knowledge, identify gaps, and refine the research problem",
+      "Prove the researcher's opinion",
+      "Eliminate the need for hypothesis"
+    ],
+    ans: 1
+  },
+  {
+    q: "A research proposal should contain all of the following EXCEPT:",
+    opts: [
+      "Statement of the problem",
+      "Literature review",
+      "Final research findings",
+      "Methodology"
+    ],
+    ans: 2
+  },
+  {
+    q: "The step following the formulation of the research problem in the research agenda is usually:",
+    opts: [
+      "Data analysis",
+      "Conclusion",
+      "Review of related literature",
+      "Reporting"
+    ],
+    ans: 2
+  },
+  {
+    q: "The research design is developed primarily to:",
+    opts: [
+      "Impress the supervisor",
+      "Provide a clear plan for how the research will be conducted, including data collection and analysis procedures",
+      "Replace the need for a hypothesis",
+      "Summarize findings"
+    ],
+    ans: 1
+  },
+  {
+    q: "When formulating research objectives, they should be:",
+    opts: [
+      "Vague and general",
+      "Limited to one word",
+      "Written as questions only",
+      "Specific, measurable, achievable, relevant, and time-bound (SMART)"
+    ],
+    ans: 3
+  },
+  {
+    q: "A research hypothesis should:",
+    opts: [
+      "Be untestable",
+      "State a clear, testable relationship or prediction between variables",
+      "Contain personal opinions",
+      "Be formulated after data collection"
+    ],
+    ans: 1
+  },
+  {
+    q: "The main purpose of the methodology section in a research proposal is to:",
+    opts: [
+      "Present findings",
+      "Review literature",
+      "Describe the research design, population, sample, instruments, and data analysis procedures",
+      "Discuss implications"
+    ],
+    ans: 2
+  },
+  {
+    q: "Which of the following comes last in the research agenda?",
+    opts: [
+      "Problem identification",
+      "Hypothesis formulation",
+      "Data collection and analysis",
+      "Reporting and dissemination"
+    ],
+    ans: 3
+  },
+  {
+    q: "A researcher who skips the literature review and proceeds directly to data collection is likely to:",
+    opts: [
+      "Save time and produce better research",
+      "Miss the opportunity to learn from existing studies and may duplicate existing work",
+      "Guarantee originality",
+      "Improve validity"
+    ],
+    ans: 1
+  },
+  {
+    q: "Research methods can be classified according to:",
+    opts: [
+      "Purpose only",
+      "Sample size only",
+      "Purpose, methodology, and specific techniques",
+      "Location only"
+    ],
+    ans: 2
+  },
+  {
+    q: "The two broad classifications of research according to Creswell (1994) are:",
+    opts: [
+      "Basic and applied",
+      "Quantitative and qualitative",
+      "Historical and experimental",
+      "Descriptive and inferential"
+    ],
+    ans: 1
+  },
+  {
+    q: "Qualitative research is sometimes referred to as all of the following EXCEPT:",
+    opts: [
+      "Interpretative",
+      "Naturalistic",
+      "Constructivist",
+      "Positivist"
+    ],
+    ans: 3
+  },
+  {
+    q: "Quantitative research is sometimes referred to as all of the following EXCEPT:",
+    opts: [
+      "Traditional",
+      "Positivist",
+      "Constructivist",
+      "Experimental"
+    ],
+    ans: 2
+  },
+  {
+    q: "A researcher who uses numerical data and statistical analysis to examine relationships between variables is conducting:",
+    opts: [
+      "Qualitative research",
+      "Historical research",
+      "Ethnography",
+      "Quantitative research"
+    ],
+    ans: 3
+  },
+  {
+    q: "Which research method involves the in-depth study of a single individual, group, or event to explore underlying principles?",
+    opts: [
+      "Survey research",
+      "Case study research",
+      "Correlational research",
+      "Experimental research"
+    ],
+    ans: 1
+  },
+  {
+    q: "Experimental research is characterized by:",
+    opts: [
+      "Random assignment of subjects to groups and administration of treatments to assess effects",
+      "Collection of historical documents",
+      "Observation of cultural groups",
+      "Analysis of existing data only"
+    ],
+    ans: 0
+  },
+  {
+    q: "Quasi-experimental research differs from true experimental research in that it:",
+    opts: [
+      "Uses larger samples",
+      "Collects only qualitative data",
+      "Does not use random assignment and control",
+      "Is always conducted in the laboratory"
+    ],
+    ans: 2
+  },
+  {
+    q: "In a descriptive survey, the researcher:",
+    opts: [
+      "Manipulates variables to test cause and effect",
+      "Conducts in-depth analysis of a single case",
+      "Studies historical documents",
+      "Describes the incidence, frequency, and distribution of characteristics in a population"
+    ],
+    ans: 3
+  },
+  {
+    q: "The main purpose of correlational research is to:",
+    opts: [
+      "Establish cause and effect",
+      "Determine the relationship between two or more variables without probing for causation",
+      "Describe cultural groups",
+      "Analyze historical events"
+    ],
+    ans: 1
+  },
+  {
+    q: "Philosophical research primarily relies on:",
+    opts: [
+      "Statistical analysis of numerical data",
+      "Random sampling and surveys",
+      "Logical reasoning, argumentation, and conceptual analysis",
+      "Laboratory experiments"
+    ],
+    ans: 2
+  },
+  {
+    q: "Historical research attempts to:",
+    opts: [
+      "Predict future events through experiments",
+      "Manipulate variables in natural settings",
+      "Conduct surveys on current issues",
+      "Solve problems arising from historical contexts through gathering and examining relevant data"
+    ],
+    ans: 3
+  },
+  {
+    q: "A major source of data in historical research is:",
+    opts: [
+      "Questionnaires administered to respondents",
+      "Primary documents, records, and artifacts from the past",
+      "Laboratory measurements",
+      "Focus group discussions"
+    ],
+    ans: 1
+  },
+  {
+    q: "The main challenge of historical research is:",
+    opts: [
+      "Too much available data",
+      "Excessive participant cooperation",
+      "Difficulty in verifying the authenticity and reliability of historical sources",
+      "Lack of research questions"
+    ],
+    ans: 2
+  },
+  {
+    q: "Philosophical research is concerned with:",
+    opts: [
+      "Collecting numerical data",
+      "Conducting experiments",
+      "Surveying populations",
+      "Examining fundamental questions about knowledge, reality, and values through rational inquiry"
+    ],
+    ans: 3
+  },
+  {
+    q: "When evaluating a historical source, the researcher should consider:",
+    opts: [
+      "The source's popularity only",
+      "Authenticity, credibility, and potential bias of the source",
+      "The length of the document",
+      "The color of the paper"
+    ],
+    ans: 1
+  },
+  {
+    q: "The purpose of philosophical research in education is to:",
+    opts: [
+      "Measure student performance numerically",
+      "Predict student enrollment numbers",
+      "Clarify concepts, examine assumptions, and develop coherent frameworks for understanding educational practice",
+      "Conduct experiments on teaching methods"
+    ],
+    ans: 2
+  },
+  {
+    q: "Which of the following best distinguishes historical research from experimental research?",
+    opts: [
+      "Historical research manipulates variables while experimental research does not",
+      "Both are identical in method",
+      "Historical research uses only quantitative data",
+      "Historical research studies past events without manipulation while experimental research involves manipulation and control of variables"
+    ],
+    ans: 3
+  },
+  {
+    q: "Naturalistic inquiry is characterized by:",
+    opts: [
+      "Conducting research in controlled laboratory settings",
+      "Studying phenomena in their natural settings without manipulation",
+      "Using only numerical data",
+      "Random assignment to treatment groups"
+    ],
+    ans: 1
+  },
+  {
+    q: "A case study is best suited for:",
+    opts: [
+      "Large-scale population surveys",
+      "Testing hypotheses in controlled settings",
+      "In-depth exploration of a bounded system such as an individual, group, or event",
+      "Historical document analysis"
+    ],
+    ans: 2
+  },
+  {
+    q: "The main advantage of a case study is:",
+    opts: [
+      "Generalizability to the entire population",
+      "Low cost and quick results",
+      "Statistical precision",
+      "Rich, detailed, and contextualized understanding of the case"
+    ],
+    ans: 3
+  },
+  {
+    q: "A major limitation of case study research is:",
+    opts: [
+      "It provides too much detail",
+      "Findings may not be generalizable to other settings or populations",
+      "It requires too many participants",
+      "It cannot use multiple data sources"
+    ],
+    ans: 1
+  },
+  {
+    q: "Naturalistic inquiry typically uses which of the following data collection methods?",
+    opts: [
+      "Only questionnaires",
+      "Laboratory experiments",
+      "Observation, interviews, and document analysis in natural settings",
+      "Standardized tests"
+    ],
+    ans: 2
+  },
+  {
+    q: "In naturalistic inquiry, the researcher is considered:",
+    opts: [
+      "Completely detached and objective",
+      "Unnecessary for data collection",
+      "Only a data analyst",
+      "The primary instrument of data collection and interpretation"
+    ],
+    ans: 3
+  },
+  {
+    q: "When a case study uses multiple sources of evidence (interviews, observations, documents), this is done to:",
+    opts: [
+      "Complicate the research",
+      "Enhance the credibility and validity of findings through triangulation",
+      "Save time",
+      "Increase sample size"
+    ],
+    ans: 1
+  },
+  {
+    q: "The boundaries of a case in case study research refer to:",
+    opts: [
+      "The geographic location only",
+      "The statistical software used",
+      "The time period, setting, and participants that define what is included in the case",
+      "The research budget"
+    ],
+    ans: 2
+  },
+  {
+    q: "Descriptive research is primarily concerned with:",
+    opts: [
+      "Establishing cause-and-effect relationships",
+      "Manipulating variables",
+      "Testing hypotheses about causation",
+      "Describing the characteristics of a population or phenomenon"
+    ],
+    ans: 3
+  },
+  {
+    q: "A descriptive survey typically collects data on:",
+    opts: [
+      "The causes of a phenomenon",
+      "Incidence, frequency, and distribution of characteristics",
+      "Historical events",
+      "Cultural patterns"
+    ],
+    ans: 1
+  },
+  {
+    q: "Which of the following is an example of descriptive research?",
+    opts: [
+      "A study testing whether a new drug cures a disease",
+      "A study analyzing the causes of the Nigerian Civil War",
+      "A survey describing the demographic characteristics of university students",
+      "An experiment on the effect of temperature on plant growth"
+    ],
+    ans: 2
+  },
+  {
+    q: "The main limitation of descriptive research is that:",
+    opts: [
+      "It provides too much detail",
+      "It requires laboratory equipment",
+      "It cannot use questionnaires",
+      "It cannot explain why the phenomenon occurs, only describe what is occurring"
+    ],
+    ans: 3
+  },
+  {
+    q: "In descriptive research, the researcher typically:",
+    opts: [
+      "Manipulates the independent variable",
+      "Does not manipulate variables but observes and describes them as they are",
+      "Uses random assignment to groups",
+      "Conducts clinical trials"
+    ],
+    ans: 1
+  },
+  {
+    q: "A cross-sectional descriptive survey:",
+    opts: [
+      "Follows the same respondents over a long period",
+      "Manipulates variables",
+      "Collects data from a population at a single point in time",
+      "Uses only qualitative methods"
+    ],
+    ans: 2
+  },
+  {
+    q: "A longitudinal descriptive survey:",
+    opts: [
+      "Collects data at one point in time",
+      "Uses only secondary data",
+      "Involves laboratory experiments",
+      "Follows the same respondents over an extended period"
+    ],
+    ans: 3
+  },
+  {
+    q: "The key feature of experimental research is:",
+    opts: [
+      "Observation without manipulation",
+      "Manipulation of the independent variable and control of extraneous variables",
+      "Use of historical documents",
+      "Descriptive analysis only"
+    ],
+    ans: 1
+  },
+  {
+    q: "In an experiment, the group that receives the treatment is called the:",
+    opts: [
+      "Control group",
+      "Sample group",
+      "Experimental or treatment group",
+      "Population group"
+    ],
+    ans: 2
+  },
+  {
+    q: "The group that does not receive the treatment in an experiment is called the:",
+    opts: [
+      "Experimental group",
+      "Treatment group",
+      "Sample group",
+      "Control group"
+    ],
+    ans: 3
+  },
+  {
+    q: "Action research is characterized by:",
+    opts: [
+      "Large-scale generalizable findings",
+      "A focus on solving local problems in local settings through cycles of planning, action, observation, and reflection",
+      "Historical document analysis",
+      "Laboratory experiments"
+    ],
+    ans: 1
+  },
+  {
+    q: "The primary goal of action research is to:",
+    opts: [
+      "Develop grand theories",
+      "Publish in academic journals",
+      "Improve practice and solve immediate practical problems",
+      "Test hypotheses in controlled settings"
+    ],
+    ans: 2
+  },
+  {
+    q: "Random assignment in experimental research helps to:",
+    opts: [
+      "Increase sample size",
+      "Eliminate the need for a control group",
+      "Guarantee significant results",
+      "Ensure equivalence of groups and control for confounding variables"
+    ],
+    ans: 3
+  },
+  {
+    q: "A researcher conducts a study to improve reading comprehension among primary school pupils in her school by implementing a new teaching strategy and observing its effects. This is an example of:",
+    opts: [
+      "Basic research",
+      "Action research",
+      "Historical research",
+      "Ethnography"
+    ],
+    ans: 1
+  },
+  {
+    q: "The population in research refers to:",
+    opts: [
+      "The sample selected for study",
+      "The research instrument",
+      "The entire set of individuals or objects to which the researcher wants to generalize findings",
+      "The data analysis technique"
+    ],
+    ans: 2
+  },
+  {
+    q: "A sample is:",
+    opts: [
+      "The entire population",
+      "A subset of the population selected for study",
+      "A research instrument",
+      "A data collection method"
+    ],
+    ans: 1
+  },
+  {
+    q: "Random sampling ensures that:",
+    opts: [
+      "Only willing participants are selected",
+      "The sample is always representative",
+      "The research is always valid",
+      "Every member of the population has an equal chance of being selected"
+    ],
+    ans: 3
+  },
+  {
+    q: "Stratified sampling involves:",
+    opts: [
+      "Selecting participants based on convenience",
+      "Dividing the population into subgroups (strata) and randomly sampling from each",
+      "Selecting every nth person on a list",
+      "Selecting only experts"
+    ],
+    ans: 1
+  },
+  {
+    q: "A researcher selects every 10th name from a list of employees. This is an example of:",
+    opts: [
+      "Simple random sampling",
+      "Stratified sampling",
+      "Systematic sampling",
+      "Convenience sampling"
+    ],
+    ans: 2
+  },
+  {
+    q: "Convenience sampling is a type of:",
+    opts: [
+      "Probability sampling",
+      "Stratified sampling",
+      "Random sampling",
+      "Non-probability sampling"
+    ],
+    ans: 3
+  },
+  {
+    q: "The main advantage of probability sampling over non-probability sampling is:",
+    opts: [
+      "It is cheaper",
+      "It allows generalization to the population and reduces selection bias",
+      "It requires smaller samples",
+      "It eliminates the need for a sampling frame"
+    ],
+    ans: 1
+  },
+  {
+    q: "A researcher who studies the entire population rather than a subset is conducting a:",
+    opts: [
+      "Sample survey",
+      "Census",
+      "Case study",
+      "Experiment"
+    ],
+    ans: 1
+  },
+  {
+    q: "The sampling frame is:",
+    opts: [
+      "The sample selected",
+      "The research instrument",
+      "A list of all elements in the population from which the sample is drawn",
+      "The data analysis plan"
+    ],
+    ans: 2
+  },
+  {
+    q: "Snowball sampling is most useful when:",
+    opts: [
+      "The population is large and easily accessible",
+      "The population is hidden or hard to reach, and participants refer others",
+      "Random selection is required",
+      "Stratification is needed"
     ],
     ans: 1
   }
